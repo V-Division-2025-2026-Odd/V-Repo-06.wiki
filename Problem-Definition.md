@@ -20,7 +20,22 @@ There is a need for an ESP32-based octapod robot capable of walking efficiently 
 |15.|WHAT IS THE  MAXIMUM BUDGET FOR BULDING IT?|LESS THAN 5000|Constraint   |
 |16.|WHAT  THE WALKING SPEED OF THE MACHINE?|0.2-0.5 m/s FOR STABILITY AND SAFETY| Constraint  |
 |17.|WHAT ENVIRONMENTAL CONDITIONS MUST BE CONSIDERED?|THE MACHINE SHOULD OPERATE IN NORMALS CONDITIONS AVOIDING WATER OR EXTREME HEAT| Constraint  |
-
+## 1.2 Basic Survey and requirements
+|Sl.No| Observation from surveys |Requirements|
+|-----|--------------------------|------------|
+|1.| Weight of the Robot| The robot should be lightweight and portable for easy handling and movement| 
+|2.| Walking Mechanism | The robot should achieve smooth and balanced eight-legged walking using synchronized servo motion|
+|3.| Cost | The system should be developed within a minimum budget using easily available components| 
+|4.| Materials Used | Materials must be lightweight, durable, and suitable for precise motion without adding extra load |
+|5.| Stability and Control |The robot must maintain proper balance while walking and respond effectively to programmed commands|
+## 1.3  Identifying Client's Objectives
+|Sl.No| Objectives|
+|-----|------------|
+|1.|The robot should be semi-automatic, capable of performing walking motion through programmed control|
+|2.|The robot should be portable and lightweight for easy transportation|
+|3.|The robot should be stable while walking on different surfaces without losing balance|
+|4.|The robot should be energy-efficient and operate effectively with a rechargeable power source|
+|5.|The robot should be user-friendly, allowing simple control through wireless communication or pre-programmed commands|
 
 
 
