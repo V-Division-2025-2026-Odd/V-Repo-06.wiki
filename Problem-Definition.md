@@ -1,6 +1,5 @@
 # Need statement:
-There is a need for an ESP32-based octapod robot capable of walking efficiently on uneven surfaces where wheeled robots cannot operate. This project demonstrates stable eight-legged locomotion using mechanical linkages and servo motor control.
-## 1.1 Question and Answer
+To explore how robots mimic human/animal foot motion we need a octapod walking machine that can step forward, sense obstacles, and keep itself balanced using heel to toe contact.
 |Sl.No|  Questions   |         Answer          |   Objective/Function/Constraint  |
 |-----|--------------|-------------------------|----------------------------------|
 | 1.|SHOULD THE MACHINE BE AUTOMATIC OR MANUAL OR SEMI-AUTOMTIC?|THE MACHINE SHOULD BE SEMI-AUTOMATC.| Objective |
