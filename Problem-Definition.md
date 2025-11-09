@@ -35,9 +35,29 @@ To explore how robots mimic human/animal foot motion we need a octapod walking m
 |3.|The robot should be stable while walking on different surfaces without losing balance|
 |4.|The robot should be energy-efficient and operate effectively with a rechargeable power source|
 |5.|The robot should be user-friendly, allowing simple control through wireless communication or pre-programmed commands|
-
-
-
+### Problem definition version 1.1:
+Design an ESP32-based semi-automatic walking machine capable of stable eight-leg locomotion. The robot should move efficiently on uneven surfaces, be lightweight, portable, and user-friendly, with precise motion control through servo motors.
+## 1.4 Identify constraints
+|Sl.No | Constraints|
+|-- | --------------|
+| 1. | The maximum weight of the machine should be within 2 kg, and its dimensions should be approximately 1.5 ft × 1.5 ft × 1.5 ft|
+| 2.| The maximum budget for building the machine should be less than Rs. 5000|
+| 3.| The walking speed of the machine should be 0.2–0.5 m/s to ensure stability and safety|
+| 4.| The machine should operate under normal environmental conditions, avoiding water or extreme heat|
+### Problem definition version 1.2:
+Design an ESP32-based semi-automatic octapod walking robot capable of smooth and stable movement on different terrains. The robot should be portable, lightweight, and user-friendly. It must not exceed the volume of 3 cubic feet, have a budget below Rs. 5000, and should operate continuously for at least 2 hours.
+## 1.5 Establish Functions
+|Sl.No | Functions|
+|--- | -----------|
+|1. | The main function of the leg mechanism is to lift up the legs and place them down during motion|
+|2. | The control system supports the machine by maintaining balance and stability while walking|
+|3. | Motion in the walking machine is achieved by changing speed and direction as required|
+|4. | The machine will follow a straight-line walking pattern for controlled movement|
+|5. | The machine ensures safety while walking by avoiding collisions and obstacles|
+|6. | The walking machine detects and avoids obstacles using sensors|
+|7. | The machine responds to detected obstacles by activating LED and buzzer alerts|
+### Problem definition version 1.3:
+Design an ESP32-based semi-automatic octapod walking robot capable of maintaining balance and movement across uneven surfaces with precise gait control. The robot should be portable and user-friendly, have a volume not exceeding 3 cubic feet, and a budget under Rs. 5000. It should alert the user when the battery is low and automatically stop movement when an obstacle is detected in its path.
 
 
 
